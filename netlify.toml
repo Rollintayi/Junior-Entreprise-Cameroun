@@ -1,0 +1,17 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/a%20propos.html"
+  to = "/a-propos.html"
+  status = 301
+
+[[redirects]]
+  from = "/activit%C3%A9s.html"
+  to = "/activites.html"
+  status = 301
+
+[[redirects]]
+  from = "/gefiactualit%C3%A9.html"
+  to = "/gefiactualite.html"
+  status = 301
